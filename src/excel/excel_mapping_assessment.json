@@ -1,0 +1,94 @@
+{
+  "assessment_sheet": {
+    "vehicle_reg_no": "G2",
+
+    "spare_parts": {
+      "anchor_text": "SPARE PARTS",
+      "header_row_offset": 3,
+      "data_start_offset": 4,
+      "columns": {
+        "sl_no": "B",
+        "description": "C",
+        "bill_s_no": "D",
+        "estimated_cost": "E",
+        "assessed_cost": "F",
+        "rate_of_dep": "G",
+        "dep_amount": "H",
+        "taxable_amount": "I",
+        "gst_percent": "J",
+        "gst_amount": "K",
+        "quantity": "L",
+        "final_amount": "M",
+        "part_material": "N"
+      },
+      "input_fields": [
+        "sl_no",
+        "description",
+        "bill_s_no",
+        "estimated_cost",
+        "assessed_cost",
+        "quantity",
+        "part_material"
+      ],
+      "calculated_fields": [
+        "rate_of_dep",
+        "dep_amount",
+        "taxable_amount",
+        "gst_percent",
+        "gst_amount",
+        "final_amount"
+      ]
+    },
+
+    "labour_charges": {
+      "anchor_text": "LABOUR CHARGES",
+      "header_row_offset": 3,
+      "data_start_offset": 4,
+      "columns": {
+        "sl_no": "B",
+        "description": "C",
+        "bill_s_no": "D",
+        "estimated_cost": "E",
+        "assessed_cost": "F",
+        "rate_of_dep": "G",
+        "dep_amount": "H",
+        "taxable_amount": "I",
+        "gst_percent": "J",
+        "gst_amount": "K",
+        "final_amount": "L"
+      }
+    },
+
+    "summary_of_assessment": {
+      "anchor_text": "SUMMARY OF ASSESSMENT",
+      "header_row_offset": 3,
+      "data_start_offset": 4,
+      "columns": {
+        "total_spare_parts": "Total Spare Parts",
+        "total_labour_charges": "Total Labour Charges",
+        "less_excess": "Less Excess",
+        "net_assessment": "Net Assessment"
+      }
+    },
+    "summary_of_estimation": {
+      "anchor_text": "SUMMARY OF ESTIMATION",
+      "header_row_offset": 3,
+      "data_start_offset": 4,
+      "columns": {
+        "total_spare_parts_estimation": "Spare Parts Estimation",
+        "total_labour_charges_estimation": "Labour Charges Estimation",
+        "net_estimation": "Net Estimation"
+      }
+    },
+    "gst_summary": {
+      "anchor_text": "GST Summary",
+      "header_row_offset": 3,
+      "data_start_offset": 4,
+      "columns": {
+        "total_spare_parts_gst": "Total GST on Parts",
+        "total_labour_charges_gst": "Total GST on Labour",
+        "net_gst": "Grand Total GST"
+      }
+    }
+  }
+}

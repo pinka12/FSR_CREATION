@@ -1,0 +1,211 @@
+{
+  "policy_details": {
+    "insurer_name": {
+      "anchor": "Insurer"
+    },
+    "issuing_office": {
+      "anchor": "Issuing Office"
+    },
+    "deputing_office": {
+      "anchor": "Deputing Office"
+    },
+    "policy_number": {
+      "anchor": "Policy No."
+    },
+    "payment_mode": {
+      "anchor": "MODE OF PAYMENT"
+    },
+    "policy_start_date": {
+      "anchor": "Valid From"
+    },
+    "policy_end_date": {
+      "anchor": "Valid To"
+    },
+    "insured_declared_value": {
+      "anchor": "IDV"
+    },
+    "policy_type": {
+      "anchor": "Policy Type"
+    },
+    "claim_number": {
+      "anchor": "Claim No."
+    },
+    "insured_name": {
+      "anchor": "Insured"
+    },
+    "insured_address": {
+      "anchor": "Address"
+    }
+  },
+
+  "vehicle_particulars": {
+    "vehicle_number": {
+      "anchor": "Registered No."
+    },
+    "date_of_registration": {
+      "anchor": "Date of Registration"
+    },
+    "chassis_no": {
+      "anchor": "Chassis No"
+    },
+    "engine_no": {
+      "anchor": "Engine No"
+    },
+    "make_model": {
+      "anchor": "Make"
+    },
+    "type_of_body": {
+      "anchor": "Type of Body"
+    },
+    "class_of_vehicle": {
+      "anchor": "Class of Vehicle"
+    },
+    "fitness_certificate_no": {
+      "anchor": "Fitness Certificate No."
+    },
+    "fitness_certificate_valid_upto": {
+      "anchor": "Fitness Certificate Valid upto"
+    },
+    "permit_no": {
+      "anchor": "Permit No."
+    },
+    "permit_valid_upto": {
+      "anchor": "Permit Valid upto"
+    },
+    "type_of_permit": {
+      "anchor": "Type of Permit"
+    },
+    "seating_capacity": {
+      "anchor": "Passenger Carrying Capacity"
+    },
+    "cubic_capacity": {
+      "anchor": "Cubic Capacity"
+    },
+    "road_tax_paid_upto": {
+      "anchor": "Tax paid upto"
+    },
+    "unladen_weight": {
+      "anchor": "Unladen Weight"
+    },
+    "laden_weight": {
+      "anchor": "Laden Weight"
+    },
+    "number_of_cylinders": {
+      "anchor": "Number of Cylinders"
+    },
+    "month_year_of_manufacture": {
+      "anchor": "Month & Year of Manufacture"
+    },
+    "emission_norms": {
+      "anchor": "Emission Norms"
+    },
+    "horse_power": {
+      "anchor": "Horse Power"
+    },
+    "wheel_base": {
+      "anchor": "Wheel Base"
+    },
+    "registered_owner": {
+      "anchor": "Registered Owner"
+    },
+    "fuel": {
+      "anchor": "Fuel"
+    },
+    "colour": {
+      "anchor": "Colour"
+    }
+  },
+
+  "driver_particulars": {
+    "name_of_driver": {
+      "anchor": "(i) Name of the Driver"
+    },
+    "motor_driving_license_no": {
+      "anchor": "(ii) Motor Driving License No."
+    },
+    "date_of_issue": {
+      "anchor": "(iii) Date of issue"
+    },
+    "valid_upto": {
+      "anchor": "(iv) Valid up to"
+    },
+    "licencing_authority": {
+      "anchor": "(v) Issuing Authority"
+    },
+    "type_of_licence": {
+      "anchor": "(vi) Type of License"
+    },
+    "badge_no": {
+      "anchor": "(vii) Badge No."
+    },
+    "endorsement": {
+      "anchor": "(viii) Endorsement of License"
+    }
+  },
+
+  "accident_particulars": {
+    "date_of_accident": {
+      "anchor": "Date of Accident"
+    },
+    "time_of_accident": {
+      "anchor": "Time of Accident"
+    },
+    "place_of_accident": {
+      "anchor": "Place of Accident"
+    },
+    "place_of_survey": {
+      "anchor": "Place of Survey"
+    },
+    "date_of_deputation": {
+      "anchor": "Date of Deputation"
+    },
+    "date_of_survey": {
+      "anchor": "Date of Survey"
+    },
+    "time_of_survey": {
+      "anchor": "Time of Survey"
+    },
+    "estimated_loss": {
+      "anchor": "Estimated Loss"
+    },
+    "third_party_injury": {
+      "anchor": "Third Party Injury"
+    },
+    "third_party_property_damage": {
+      "anchor": "Third Party Property Damage"
+    },
+    "third_party_details": {
+      "anchor": "Third Party Details"
+    },
+    "cause_of_accident": {
+      "anchor": "Cause of Accident"
+    },
+    "pre_accident_condition": {
+      "anchor": "Pre Accident Condition"
+    }
+  },
+
+  "police_report": {
+    "police_reported": {
+      "anchor": "(i) Whether reported to the Police"
+    },
+    "police_station_name": {
+      "anchor": "(ii) Name of the Police Station"
+    },
+    "station_diary_entry_no": {
+      "anchor": "Station Diary Entry No"
+    },
+    "punchnama_carried_out": {
+      "anchor": "Punchnama Carried Out"
+    }
+  },
+
+  "claim_form": {
+    "workshop_name": {
+      "anchor": "Workshop Name"
+    },
+    "workshop_contact": {
+      "anchor": "Workshop Contact No"
+    }
+  }
+}

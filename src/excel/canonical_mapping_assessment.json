@@ -1,0 +1,52 @@
+{
+  "description": "Canonical mapping for Assessment Sheet - maps estimate data (PRIMARY) from invoice_details with matched final invoice assessed amounts to Excel cells and tables",
+  "version": "2.0",
+  "sheet_name": "Assessment",
+  "fixed_fields": {
+    "invoice_details.vehicle_registration_number": "assessment_sheet.vehicle_reg_no"
+  },
+  "summary_fields": {
+    "policy_details.less_excess": "assessment_sheet.summary_of_assessment.less_excess"
+  },
+  "table_mappings": {
+    "spare_parts": {
+      "source_array": "invoice_details.parts_list",
+      "target_table": "assessment_sheet.spare_parts",
+      "field_mappings": {
+        "description": "description",
+        "sl_no": "serial_no",
+        "bill_s_no": "final_invoice_serial_no",
+        "estimated_cost": "price",
+        "assessed_cost": "assessed_amount",
+        "quantity": "quantity",
+        "part_material": "part_material"
+      }
+    },
+    "labour_charges": {
+      "source_array": "invoice_details.labour_charges_list",
+      "target_table": "assessment_sheet.labour_charges",
+      "field_mappings": {
+        "description": "description",
+        "sl_no": "serial_no",
+        "bill_s_no": "final_invoice_serial_no",
+        "estimated_cost": "price",
+        "assessed_cost": "assessed_amount"
+      }
+    }
+  },
+  "fixed_cells": {
+    "invoice_details.vehicle_registration_number": "assessment_sheet.vehicle_reg_no"
+  },
+  "notes": {
+    "auto_calculated_fields": [
+      "rate_of_dep",
+      "dep_amount",
+      "taxable_amount",
+      "gst_percent",
+      "gst_amount"
+    ],
+    "auto_generated_fields": ["sl_no"],
+    "explanation": "PRIMARY SOURCE: invoice_details (ESTIMATE_BILL). Description from estimate, price (estimated_cost) from estimate, assessed_amount matched from final invoice. Only populate: sl_no (auto), description, bill_s_no, estimated_cost, assessed_cost, quantity, part_material. Other fields left blank for Excel formulas to calculate.",
+    "logic_change": "v2.0 - Reversed logic: Estimate descriptions are PRIMARY, final invoice assessed amounts are matched and added to estimate parts. Unmatched final invoice parts are appended with estimated_cost = 0."
+  }
+}
