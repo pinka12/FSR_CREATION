@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  --rs-navy: #0b2a5b;
+  --rs-blue: #0f4fa3;
+  --rs-sky: #2f7be5;
+  --rs-gold: #d5a028;
+  --rs-gold-dark: #b07d12;
+  --rs-ink: #0c1b2e;
+}
+
+body {
+  @apply text-slate-900;
+  background: radial-gradient(circle at top left, #e6f0ff, #f7fbff 40%, #ffffff 70%);
+}
+
+@keyframes floaty {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0px); }
+}
+
+@keyframes spinSlow {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.floaty {
+  animation: floaty 7s ease-in-out infinite;
+}
+
+.spin-slow {
+  animation: spinSlow 24s linear infinite;
+}
+
+.page-fit {
+  min-height: calc(100vh - 96px);
+}
